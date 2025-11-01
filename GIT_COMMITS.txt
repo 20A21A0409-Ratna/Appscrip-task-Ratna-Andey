@@ -1,0 +1,7 @@
+Suggested commit messages (use in this order):
+
+1. Initial setup: Next.js app and basic layout
+2. Add product grid and server-side data fetch
+3. Add filters sidebar and responsive styles
+4. Improve SEO: meta tags and JSON-LD
+5. Minor tweaks and README
